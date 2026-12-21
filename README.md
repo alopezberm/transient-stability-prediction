@@ -72,3 +72,10 @@ python src/make_notebook.py               # regenerate the explained notebook
 ```
 
 `run_all.py` was rerun from scratch after the last submission and gives the six uploaded files exactly (0 differing decisions). Intermediate results go to `cache/`. The diagnostics in `src/diagnostics/` read that cache, so run them after `run_all.py`.
+
+## Author
+
+**Alejandro López Bermejo** — individual entry in the second Kaggle competition of DTU course 46765
+*Machine Learning for Energy Systems* (autumn 2026), MSc Sustainable Energy Systems. My entry to the first one is
+[unsupervised-nilm](https://github.com/alopezberm/unsupervised-nilm).
+[LinkedIn](https://www.linkedin.com/in/alejandrolopezbermejo)
